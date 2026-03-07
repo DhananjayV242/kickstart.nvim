@@ -31,10 +31,11 @@ require('lazy').setup({
   require 'kickstart.plugins.conform',
 
   -- Expanding default NVIM LSP capabilities
-  require 'kickstart.plugins.blink-cmp',
+  -- require 'kickstart.plugins.blink-cmp',
+  require 'kickstart.plugins.nvim-cmp',
 
   -- tokyonight colorscheme
-  require 'kickstart.plugins.tokyonight',
+  require 'kickstart.plugins.kanagawa',
 
   require 'kickstart.plugins.todo-comments',
 
@@ -45,7 +46,7 @@ require('lazy').setup({
   require 'kickstart.plugins.treesitter',
 
   require 'kickstart.plugins.neo-tree',
-  require 'kickstart.plugins.lazygit',
+  -- require 'kickstart.plugins.lazygit',
   require 'kickstart.plugins.alpha',
   -- The following comments only work if you have downloaded the kickstart repo, not just copy pasted the
   -- init.lua. If you want these files, they are in the repository, so you can just download them and
@@ -85,4 +86,5 @@ require('lazy').setup({
       lazy = '💤 ',
     },
   },
+  git = {filter = false},
 })

@@ -74,3 +74,10 @@ vim.opt.scrolloff = 10
 -- instead raise a dialog asking if you wish to save the current file(s)
 -- See `:help 'confirm'`
 vim.opt.confirm = true
+
+-- Enable autoread so that neovim reloads the latest version of the file into the buffer
+-- Intended to prevent mismatches in buffer and git hunk highlights
+-- Do not need to reload files if changed elsewhere
+vim.o.autoread = true
+
+
