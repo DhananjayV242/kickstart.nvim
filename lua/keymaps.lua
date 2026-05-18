@@ -38,7 +38,7 @@ vim.keymap.set('n', '<leader>nt', ':tabnew<CR>',{desc = "[N]ew [T]ab"})
 vim.keymap.set('n', '<leader>q', ':q<CR>', {desc = "Quit"})
 vim.keymap.set('n', '<leader>Q', ':qa<CR>',{desc = "Quit All"} )
 vim.keymap.set('n', '<leader>w', ':w<CR>', {desc = "[W]rite"}) 
-vim.keymap.set('n', '<leader>W', ':w<CR>', {desc = "Write All"}) 
+vim.keymap.set('n', '<leader>W', ':wa<CR>', {desc = "Write All"}) 
 
 
 -- NOTE: Some terminals have colliding keymaps or are not able to send distinct keycodes
