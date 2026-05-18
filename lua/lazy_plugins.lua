@@ -86,5 +86,4 @@ require('lazy').setup({
       lazy = '💤 ',
     },
   },
-  git = {filter = false},
 })
