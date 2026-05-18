@@ -24,15 +24,15 @@ require('lazy').setup({
   -- Adding telescope plugin
   require 'kickstart.plugins.telescope',
 
+  -- Expanding default NVIM LSP capabilities
+  require 'kickstart.plugins.blink-cmp',
+  -- require 'kickstart.plugins.nvim-cmp',
+
   -- Main LSP Configuration
   require 'kickstart.plugins.lspconfig',
 
   -- Conform
   require 'kickstart.plugins.conform',
-
-  -- Expanding default NVIM LSP capabilities
-  -- require 'kickstart.plugins.blink-cmp',
-  require 'kickstart.plugins.nvim-cmp',
 
   -- tokyonight colorscheme
   require 'kickstart.plugins.kanagawa',
